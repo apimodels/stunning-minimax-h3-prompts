@@ -1,8 +1,8 @@
 # Stunning MiniMax H3 Prompts
 
 [![画廊](https://img.shields.io/badge/224%20条提示词%20·%20带视频-F5FF60?labelColor=111)](https://apimodels.app/zh/minimax-h3-prompts)
-[![统一 API](https://img.shields.io/badge/一个%20API-85%2B%20模型-3158E8)](https://apimodels.app/zh/models)
-[![价格](https://img.shields.io/badge/图片%20%240.01%20起%20%C2%B7%20视频%20%240.044%2F秒起-1f9e5f)](https://apimodels.app/zh/pricing)
+[![统一 API](https://img.shields.io/badge/一个%20API-190%2B%20模型-3158E8)](https://apimodels.app/zh/models)
+[![价格](https://img.shields.io/badge/H3%20Lite%20%240.01%2F秒起%20(低官方60%25)-1f9e5f)](https://apimodels.app/zh/models/minimax-h3-lite)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **MiniMax H3**（海螺 3.0）提示词库。每条提示词都配着它真正生成出来的那段视频，
@@ -27,58 +27,41 @@
 
 ---
 
-## 怎么跑这些提示词
+## 怎么跑这些提示词 —— MiniMax H3 Lite 仅 $0.01/秒起（比官方低 50%–60%）
 
-**[MiniMax H3 已经在我们的 API 上](https://apimodels.app/zh/models/minimax-h3)** —— 出片 $0.145/秒，
-原生 2K 带同步音频，5–15 秒，多模态参考给全(最多 9 张图 + 3 段视频 + 3 段音频)。
-和下面所有模型同一个端点、同一个 key：按量付费，**注册送 $1**，不用订阅。
+MiniMax H3（海螺 3）视频家族两档均已在 **[APIMODELS](https://apimodels.app/zh)** 开放，共用统一异步端点 `POST https://api.apimodels.app/v1/video/generations` 与托管 OAuth MCP（`https://api.apimodels.app/mcp`）：按量付费、无月租、**注册送 $0.20 体验金**、$10 起充、**失败调用扣费 $0.00**：
 
-所以这个仓库里的任何一条提示词，你都可以直接拿去跑，不用再去别处注册。
+- **[MiniMax H3 Lite（`minimax-h3-lite`）](https://apimodels.app/zh/models/minimax-h3-lite)** —— **480P $0.01/秒**（比 MiniMax 官方 Lite `$0.025/秒` **低 60%**）、**768P $0.02/秒**（比官方 Lite 与 Replicate `$0.04/秒` **低 50%**）。支持 1–15 秒原生同步音轨、**最多 9 张免费参考图**（官方第 6–9 张每张加收 `$0.02`）、**最多 3 段免费参考音频**（TTS 对口型与音乐卡点）以及首尾帧补间。近 30 天已稳定交付 6,290+ 条成片（中位 3.3 分钟）。
+- **[MiniMax H3（`minimax-h3`）](https://apimodels.app/zh/models/minimax-h3)** —— **768P $0.097/秒**、**原生 2K $0.145/秒**，支持 7 种画幅与参考视频动作迁移。请求字段与 Lite 完全一致，切换只改 `model`。
 
-### 图像模型 —— **$0.01** 一张起
+完整各平台比价见：**[MiniMax H3 与 H3 Lite API 全网价格对比（2026）](https://apimodels.app/zh/access/minimax-h3-api-pricing)** · **[MiniMax H3 Lite API 文档](https://apimodels.app/zh/docs/minimax-h3-lite)**
 
-| 模型 | 最低价 | 对比官方 | 是什么 |
+### 视频模型 —— **$0.01/秒起** · **MiniMax H3 Lite $0.01–$0.02/秒**
+
+| 模型 | 单价 | 对比官方 | 特点 |
 |---|---|---|---|
-| **[GPT Image 2](https://apimodels.app/zh/models/gpt-image-2)** | **$0.025** / 张（1K） | **−53%** | 原生 1K / 2K / 4K，图上文字准 |
-| [GPT Image 2（全档位）](https://apimodels.app/zh/models/gpt-image-2-all) | **$0.01** / 张 | **−53%** | 一个模型串覆盖所有分辨率 × 质量档 |
-| **[Nano Banana 2](https://apimodels.app/zh/models/nanobanana2)** | **$0.05** / 张（1K–2K） | **−25%** | Gemini 3.1 Flash Image，又快又便宜 |
-| [Nano Banana 2 Lite](https://apimodels.app/zh/models/nanobanana-2-lite) | **$0.025** / 张（统一价） | **−62%** | 最便宜的档位，1K 输出 |
-| **[Nano Banana Pro](https://apimodels.app/zh/models/nanobananapro)** | **$0.06** / 张 | **−55%** | Gemini 3 Pro，画质最好，成功率 99% |
-| [Nano Banana Pro Lite](https://apimodels.app/zh/models/nanobananapro-lite) | **$0.06** / 张 | **−55%** | Pro 画质，更轻的档位，成功率 97% |
-| [Gemini 3 Pro Image](https://apimodels.app/zh/models/gemini-3-pro-image) | **$0.10** / 张（1K–2K） | **−25%** | GA 正式版，带推理能力 |
-| [Gemini 3.1 Flash Image](https://apimodels.app/zh/models/gemini-3.1-flash-image) | **$0.04** / 张（512px） | **−40%** | 低延迟，支持对话式编辑 |
+| **[MiniMax H3 Lite](https://apimodels.app/zh/models/minimax-h3-lite)** | **$0.01** / 秒（480P）· **$0.02** / 秒（768P） | **低 50%–60%** | 1–15 秒自带音轨，9 图 + 3 音频全免，首尾帧补间 |
+| **[MiniMax H3](https://apimodels.app/zh/models/minimax-h3)** | **$0.097** / 秒（768P）· **$0.145** / 秒（2K） | — | 原生 2K + 同步音轨，9 图 + 3 视频 + 3 音频参考 |
+| **[HappyWan（万相 4.0）](https://apimodels.app/zh/models/happywan)** | **$0.05** / 秒（480P）· **$0.20** / 秒（1080P） | 比 Seedance 2.5 **低 58%–70%** | 2–45 秒长镜头，70 参考素材与 1080P 视频编辑 |
+| **[Grok Imagine Video 1.5 Lite](https://apimodels.app/zh/models/grok-imagine-video-1.5-lite)** | **$0.01** / 秒（480p）· **$0.015** / 秒（720p） | **低 50%–64%** | 约 12 秒极速出片，自带原生同步音轨 |
+| **[VEO 3.1 Fast HD](https://apimodels.app/zh/models/veo-3.1-fast-hd)** | **$0.08** / 8 秒片（720p） | **低 90%** | 免 Vertex AI 配置，高性价比 720p 速出 |
+| **[Seedance 2.5](https://apimodels.app/zh/models/seedance-2.5)** | **$0.120** / 秒 | 免企业认证直调 | 4–30 秒、50 多模态参考素材、支持编辑与延长 |
+| **[Kling 4.0](https://apimodels.app/zh/models/kling-4.0)** | **$0.157** / 秒 | 同官方价、免资源包 | 电影级运镜、关键帧与 `@subject` 控制 |
 
-**[957 条 GPT Image 2 提示词 →](https://apimodels.app/zh/gpt-image-2-prompts)** ——
-同一套做法的第二个库：每条提示词都配着它生成出来的那张图，按类目浏览。
-
-### 视频模型 —— **$0.044** 一秒起 · **MiniMax H3 $0.145/秒**
-
-| 模型 | 最低价 | 对比官方 | 是什么 |
-|---|---|---|---|
-| **[MiniMax H3](https://apimodels.app/zh/models/minimax-h3)** | **$0.145** / 秒 | — | 原生 2K + 同步音频，9 图 + 3 视频 + 3 音频参考 |
-| **[Seedance 2.0](https://apimodels.app/zh/models/seedance-2.0)** | **$0.092** / 秒 | — | 字节官方 Ark 直连：9 张参考图 + 参考视频 + 参考音频 |
-| [Seedance 2.0 Fast](https://apimodels.app/zh/models/seedance-2.0-fast) | **$0.071** / 秒 | — | 能力相同的提速降本档 |
-| [Seedance 2.0 Mini](https://apimodels.app/zh/models/seedance-2.0-mini) | **$0.044** / 秒 | — | Seedance 里最便宜的档位 |
-| **[Kling V3](https://apimodels.app/zh/models/kling-v3)** | **$0.12** / 秒 | — | 3–15 秒，文生/图生视频，可带音频 |
-| **[VEO 3.1 Fast](https://apimodels.app/zh/models/veo-3.1-fast-fhd)** | **$0.07** / 8 秒片（1080p） | **−90%** | 平价 VEO，全高清 |
-| [VEO 3.1](https://apimodels.app/zh/models/veo-3.1) | **$1.00** / 8 秒片（1080p） | — | 高端标准档 |
-
-Seedance 和 Kling 按出片秒数计费，不列折扣列 —— 它们的价格是按上游 token 成本推的，
-不是对着一个标价打折。全部按量付费，不订阅、无月最低消费，**注册送 $1**。
-
-全部模型：**[apimodels.app/models](https://apimodels.app/zh/models)** ·
-API 文档：**[apimodels.app/docs](https://apimodels.app/zh/docs)** ·
+全部 190+ 模型：**[apimodels.app/models](https://apimodels.app/zh/models)** ·
+视频比价榜：**[apimodels.app/zh/compare/ai-video-api-pricing](https://apimodels.app/zh/compare/ai-video-api-pricing)** ·
+API 文档：**[apimodels.app/zh/docs/minimax-h3-lite](https://apimodels.app/zh/docs/minimax-h3-lite)** ·
 代码示例：**[apimodels-api-demo](https://github.com/apimodels/apimodels-api-demo)**
 
-### 30 秒上手
+### 30 秒上手（MiniMax H3 Lite 10 秒 768P 仅 $0.20）
 
-一个端点、一个 key，换模型只改 model 这一个字段：
+一个端点、一把 Key，在 `minimax-h3-lite` 与 `minimax-h3` 之间切换只需改 `model` 一个字段：
 
 ```bash
-curl -X POST https://apimodels.app/api/v1/images/generations-sync \
+curl -X POST https://api.apimodels.app/v1/video/generations \
   -H "Authorization: Bearer $APIMODELS_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model":"gpt-image-2-all","prompt":"a frosted glass serum bottle on wet travertine, soft daylight","aspect_ratio":"4:5","resolution":"1K"}'
+  -d '{"model":"minimax-h3-lite","prompt":"二次元赛璐璐风格少年在阳光明媚的东京屋顶奔跑，低角度动态跟拍，轻快配乐","duration":10,"resolution":"768p","ratio":"16:9"}'
 ```
 
 ---

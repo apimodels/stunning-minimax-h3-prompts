@@ -1,8 +1,8 @@
 # Stunning MiniMax H3 Prompts
 
 [![Gallery](https://img.shields.io/badge/Browse%20224%20prompts%20with%20video-F5FF60?labelColor=111)](https://apimodels.app/minimax-h3-prompts)
-[![One API](https://img.shields.io/badge/One%20API-85%2B%20models-3158E8)](https://apimodels.app/models)
-[![Pricing](https://img.shields.io/badge/Images%20from%20%240.01%20%C2%B7%20Video%20from%20%240.044%2Fs-1f9e5f)](https://apimodels.app/pricing)
+[![One API](https://img.shields.io/badge/One%20API-190%2B%20models-3158E8)](https://apimodels.app/models)
+[![Pricing](https://img.shields.io/badge/H3%20Lite%20from%20%240.01%2Fs%20(-60%25%20vs%20Official)-1f9e5f)](https://apimodels.app/models/minimax-h3-lite)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 Curated **MiniMax H3** (Hailuo 3.0) video prompts — every one shown next to the clip it
@@ -31,60 +31,41 @@ generative editing.
 
 ---
 
-## Run these prompts
+## Run these prompts — MiniMax H3 Lite from $0.01/s (50%–60% below official)
 
-**[MiniMax H3 is live on our API](https://apimodels.app/models/minimax-h3)** — $0.145 per
-second of output, native 2K with synchronized audio, 5–15s, and the full multimodal
-reference set (up to 9 images + 3 videos + 3 audio clips). Same endpoint and key as
-everything else below: pay as you go, **$1 free on sign-up**, no subscription.
+Both tiers of the MiniMax H3 (Hailuo 3) video family are live on **[APIMODELS](https://apimodels.app)** through one unified REST endpoint (`POST https://api.apimodels.app/v1/video/generations`) and hosted OAuth MCP (`https://api.apimodels.app/mcp`) — pay as you go, **$0.20 free trial on sign-up**, $10 min top-up, no subscription, and **$0.00 charged on failed tasks**:
 
-So you can take any prompt from this repo and run it without signing up anywhere else.
+- **[MiniMax H3 Lite (`minimax-h3-lite`)](https://apimodels.app/models/minimax-h3-lite)** — **$0.01/s (480P)** and **$0.02/s (768P)** (**60% below MiniMax official Lite at 480P** `$0.025/s`, **50% below official Lite & Replicate at 768P** `$0.04/s`). Includes 1–15s native synced audio, **up to 9 free reference images** (`$0.00` vs official `+$0.02/img` after 5), **up to 3 free reference audio clips** (TTS lip-sync & beat cuts), and first + last frame interpolation. 6,290+ delivered clips over the last 30 days (3.3 min median).
+- **[MiniMax H3 (`minimax-h3`)](https://apimodels.app/models/minimax-h3)** — **$0.097/s (768P)** and **$0.145/s (Native 2K)** with seven aspect ratios and reference-video motion transfer. Identical field names — swap only `model`.
 
-### Image models — from **$0.01** per image
+See full provider-by-provider breakdown: **[MiniMax H3 & H3 Lite API Pricing Compared (2026)](https://apimodels.app/access/minimax-h3-api-pricing)** · **[MiniMax H3 Lite API Docs](https://apimodels.app/docs/minimax-h3-lite)**
 
-| Model | From | vs official list | What it is |
-|---|---|---|---|
-| **[GPT Image 2](https://apimodels.app/models/gpt-image-2)** | **$0.025** / image (1K) | **−53%** | Native 1K / 2K / 4K, accurate on-image text |
-| [GPT Image 2 (all tiers)](https://apimodels.app/models/gpt-image-2-all) | **$0.01** / image | **−53%** | Every resolution × quality tier on one model string |
-| **[Nano Banana 2](https://apimodels.app/models/nanobanana2)** | **$0.05** / image (1K–2K) | **−25%** | Gemini 3.1 Flash Image — fast and cheap |
-| [Nano Banana 2 Lite](https://apimodels.app/models/nanobanana-2-lite) | **$0.025** / image (flat) | **−62%** | Cheapest tier, 1K output |
-| **[Nano Banana Pro](https://apimodels.app/models/nanobananapro)** | **$0.06** / image | **−55%** | Gemini 3 Pro — best fidelity, 99% success rate |
-| [Nano Banana Pro Lite](https://apimodels.app/models/nanobananapro-lite) | **$0.06** / image | **−55%** | Pro quality, lighter tier, 97% success rate |
-| [Gemini 3 Pro Image](https://apimodels.app/models/gemini-3-pro-image) | **$0.10** / image (1K–2K) | **−25%** | GA release, advanced reasoning |
-| [Gemini 3.1 Flash Image](https://apimodels.app/models/gemini-3.1-flash-image) | **$0.04** / image (512px) | **−40%** | Low latency, conversational editing |
-
-**[957 GPT Image 2 prompts →](https://apimodels.app/gpt-image-2-prompts)** — a second
-library, same idea: every prompt with the image it rendered, browsable by category.
-
-### Video models — from **$0.044** per second · **MiniMax H3 $0.145/s**
+### Video models — from **$0.01** per second · **MiniMax H3 Lite $0.01–$0.02/s**
 
 | Model | From | vs official list | What it is |
 |---|---|---|---|
-| **[MiniMax H3](https://apimodels.app/models/minimax-h3)** | **$0.145** / s | — | Native 2K + synced audio, 9 ref images + 3 videos + 3 audio |
-| **[Seedance 2.0](https://apimodels.app/models/seedance-2.0)** | **$0.092** / s | — | ByteDance official Ark: 9 reference images + reference video + audio |
-| [Seedance 2.0 Fast](https://apimodels.app/models/seedance-2.0-fast) | **$0.071** / s | — | Same capability, speed/cost tier |
-| [Seedance 2.0 Mini](https://apimodels.app/models/seedance-2.0-mini) | **$0.044** / s | — | Cheapest Seedance tier |
-| **[Kling V3](https://apimodels.app/models/kling-v3)** | **$0.12** / s | — | 3–15s, text- and image-to-video, optional audio |
-| **[VEO 3.1 Fast](https://apimodels.app/models/veo-3.1-fast-fhd)** | **$0.07** / 8s clip (1080p) | **−90%** | Budget VEO, full HD |
-| [VEO 3.1](https://apimodels.app/models/veo-3.1) | **$1.00** / 8s clip (1080p) | — | Premium standard tier |
+| **[MiniMax H3 Lite](https://apimodels.app/models/minimax-h3-lite)** | **$0.01** / s (480P) · **$0.02** / s (768P) | **−50% to −60%** | 1–15s synced audio, 9 free ref images + 3 free audio clips, first/last frame |
+| **[MiniMax H3](https://apimodels.app/models/minimax-h3)** | **$0.097** / s (768P) · **$0.145** / s (2K) | — | Native 2K + synced audio, 9 ref images + 3 videos + 3 audio |
+| **[HappyWan (Wan 4.0)](https://apimodels.app/models/happywan)** | **$0.05** / s (480P) · **$0.20** / s (1080P) | **−58% to −70%** vs Seedance 2.5 | 2–45s long takes, 70 multimodal refs & 1080P video editing |
+| **[Grok Imagine Video 1.5 Lite](https://apimodels.app/models/grok-imagine-video-1.5-lite)** | **$0.01** / s (480p) · **$0.015** / s (720p) | **−50% to −64%** | Fast ~12s turnaround with native audio |
+| **[VEO 3.1 Fast HD](https://apimodels.app/models/veo-3.1-fast-hd)** | **$0.08** / 8s clip (720p) | **−90%** | Fast 720p Veo 3.1 without Vertex AI setup |
+| **[Seedance 2.5](https://apimodels.app/models/seedance-2.5)** | **$0.120** / s | Global direct access | 4–30s, 50 multimodal refs, video edit/extend |
+| **[Kling 4.0](https://apimodels.app/models/kling-4.0)** | **$0.157** / s | Matches list, no packs | Cinematic motion, keyframes & `@subject` control |
 
-Seedance and Kling are billed per second of output; there is no discount column because we
-price them off the upstream token cost rather than against a list price. All prices are
-pay-as-you-go — no subscription, no monthly minimum, **$1 free on sign-up**.
-
-Full list: **[apimodels.app/models](https://apimodels.app/models)** ·
-API docs: **[apimodels.app/docs](https://apimodels.app/docs)** ·
+Full catalog (190+ models): **[apimodels.app/models](https://apimodels.app/models)** ·
+Video leaderboard: **[apimodels.app/compare/ai-video-api-pricing](https://apimodels.app/compare/ai-video-api-pricing)** ·
+API docs: **[apimodels.app/docs/minimax-h3-lite](https://apimodels.app/docs/minimax-h3-lite)** ·
 Code examples: **[apimodels-api-demo](https://github.com/apimodels/apimodels-api-demo)**
 
-### 30-second start
+### 30-second start (MiniMax H3 Lite — 10s 768P = $0.20)
 
-One endpoint, one key, and the model name is the only thing that changes between models:
+One endpoint, one key — switch between `minimax-h3-lite` and `minimax-h3` by changing only `model`:
 
 ```bash
-curl -X POST https://apimodels.app/api/v1/images/generations-sync \
+curl -X POST https://api.apimodels.app/v1/video/generations \
   -H "Authorization: Bearer $APIMODELS_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model":"gpt-image-2-all","prompt":"a frosted glass serum bottle on wet travertine, soft daylight","aspect_ratio":"4:5","resolution":"1K"}'
+  -d '{"model":"minimax-h3-lite","prompt":"A cel-shaded anime runner leaps across sunlit Tokyo rooftops, dynamic low-angle tracking shot, upbeat score","duration":10,"resolution":"768p","ratio":"16:9"}'
 ```
 
 ---
